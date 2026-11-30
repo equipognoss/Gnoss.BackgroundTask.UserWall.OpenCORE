@@ -1,4 +1,4 @@
-using Es.Riam.AbstractsOpen;
+﻿using Es.Riam.AbstractsOpen;
 using Es.Riam.Gnoss.AD.BASE_BD;
 using Es.Riam.Gnoss.AD.EntityModel;
 using Es.Riam.Gnoss.AD.EntityModelBASE;
@@ -60,7 +60,7 @@ namespace Es.Riam.Gnoss.Win.ServicioLiveUsuariosEspecifico
         #region Miembros
 
         /// <summary>
-        /// Almacena el �ltimo Score que se ha asginado a cada perfil de usuario
+        /// Almacena el último Score que se ha asginado a cada perfil de usuario
         /// </summary>
         private Dictionary<Guid, int> mListaScorePorPerfil = new Dictionary<Guid, int>();
 
@@ -82,7 +82,7 @@ namespace Es.Riam.Gnoss.Win.ServicioLiveUsuariosEspecifico
         /// <summary>
         /// Constructor
         /// </summary>
-        /// <param name="pFicheroConfiguracionSitioWeb">Ruta al archivo de configuraci�n del sitio Web</param>
+        /// <param name="pFicheroConfiguracionSitioWeb">Ruta al archivo de configuración del sitio Web</param>
         public ControladorLiveUsuariosEspecifico(int pMinutosPintarAgrupacionNuevosRegistros, IServiceScopeFactory scopedFactory, ConfigService configService, ILogger<ControladorLiveUsuariosEspecifico> logger, ILoggerFactory loggerFactory)
             : base(scopedFactory, configService,logger,loggerFactory)
         {
@@ -93,7 +93,7 @@ namespace Es.Riam.Gnoss.Win.ServicioLiveUsuariosEspecifico
 
         #endregion
 
-        #region M�todos generales
+        #region Métodos generales
 
         private void EstablecerDominioCache(EntityContext entityContext, LoggingService loggingService, IServicesUtilVirtuosoAndReplication servicesUtilVirtuosoAndReplication)
         {
@@ -347,7 +347,7 @@ namespace Es.Riam.Gnoss.Win.ServicioLiveUsuariosEspecifico
 
             if (estado != EstadoProyecto.Abierto)
             {
-                //Si el proyecto no est� abierto no notifico nada
+                //Si el proyecto no está abierto no notifico nada
                 return;
             }
             GestorParametroAplicacionDS = new GestorParametroAplicacion();
@@ -476,7 +476,7 @@ namespace Es.Riam.Gnoss.Win.ServicioLiveUsuariosEspecifico
 
                 if (esPublica && !((TipoLive)pFilaCola.Tipo).Equals(TipoLive.AgrupacionNuevosMiembros))
                 {
-                    // A mis contactos solo se notifican las acciones de comunidades de acceso restringido y p�blicas
+                    // A mis contactos solo se notifican las acciones de comunidades de acceso restringido y públicas
                     perfilMiembroID = pFilaCola.Id;
                 }
 
@@ -789,7 +789,7 @@ namespace Es.Riam.Gnoss.Win.ServicioLiveUsuariosEspecifico
         }
 
         /// <summary>
-        /// Obtiene el �ltimo Score que se asigno a un perfil
+        /// Obtiene el último Score que se asigno a un perfil
         /// </summary>
         /// <param name="pPerfilID"></param>
         /// <returns></returns>
@@ -804,7 +804,7 @@ namespace Es.Riam.Gnoss.Win.ServicioLiveUsuariosEspecifico
         }
 
         /// <summary>
-        /// Obtiene el �ltimo Score que se asigno a un usuario de proyecto
+        /// Obtiene el último Score que se asigno a un usuario de proyecto
         /// </summary>
         /// <param name="pProyectoID"></param>
         /// <param name="pUsuarioID"></param>
@@ -822,7 +822,7 @@ namespace Es.Riam.Gnoss.Win.ServicioLiveUsuariosEspecifico
         }
 
         /// <summary>
-        /// Obtiene el �ltimo Score que se asigno a un usuario de proyecto
+        /// Obtiene el último Score que se asigno a un usuario de proyecto
         /// </summary>
         /// <param name="pProyectoID"></param>
         /// <param name="pUsuarioID"></param>

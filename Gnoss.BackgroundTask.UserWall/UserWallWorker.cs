@@ -1,4 +1,4 @@
-using Es.Riam.Gnoss.Elementos.Suscripcion;
+﻿using Es.Riam.Gnoss.Elementos.Suscripcion;
 using Es.Riam.Gnoss.Servicios;
 using Es.Riam.Gnoss.Util.Configuracion;
 using Es.Riam.Gnoss.Win.ServicioLiveUsuariosEspecifico;
@@ -30,7 +30,7 @@ namespace Gnoss.BackgroundTask.UserWall
         protected override List<ControladorServicioGnoss> ObtenerControladores()
         {
             List<ControladorServicioGnoss> controladores = new List<ControladorServicioGnoss>();
-            //M�todo que carga las iniciales que se van a comprobar en los diferentes hilos.
+            //Método que carga las iniciales que se van a comprobar en los diferentes hilos.
 
             int minPintarAgrupacionUsuariosEnProyecto = _configService.ObtenerMinutosAgruparRegistrosUsuariosEnProyecto();
 
